@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Haruflix</title>
+</head>
+<body>
+    <div id="login-screen">
+        <h1 class="haruflix-titulo">Haruflix</h1>
+        <p>Boas vindas ao Haruflix! Para começar, escolha uma das opções abaixo:</p>
+        <button class="btn-estilo" onclick="entrar(false)">Entrar</button>
+        <button class="btn-estilo" onclick="verificarAdmin()">Acessar como Administrador</button>
+    </div>
+
+    <div id="main-content" class="hidden">
+        <nav id="menu-superior">
+            <h1 class="haruflix-titulo">Haruflix</h1>
+            <div class="links">
+                <button class="btn-estilo" onclick="openTab('cartaz')">Cartaz</button>
+                <button class="btn-estilo" onclick="openTab('escolhidos')">Filmes Escolhidos</button>
+                <button class="btn-estilo" onclick="openTab('react')">React</button>
+            </div>
+        </nav>
+        
+        <div id="cartaz" class="page">
+            <div id="conteudo-cartaz"></div>
+        </div>
+
+        <div id="escolhidos" class="page hidden">
+            <p>Clique aqui para adicionar os filmes que quer assistir:</p>
+            <button class="btn-estilo" onclick="addFilme()">Add</button>
+            <button id="btn-reset" class="btn-estilo hidden" onclick="resetarLista()">Resetar Lista</button>
+        </div>
+
+        <div id="react" class="page hidden">
+            <h1>React</h1>
+            <button class="btn-estilo" onclick="addVideo()">Add</button>
+            <div id="lista-videos" class="video-container"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

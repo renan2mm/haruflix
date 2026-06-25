@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head><link rel="stylesheet" href="style.css"></head>
+<body style="overflow-y: scroll; padding: 20px;">
+    <h1>Filmes Escolhidos</h1>
+    <ol id="lista-conteudo"></ol>
+    <script>
+        const lista = JSON.parse(localStorage.getItem('minhaLista')) || [];
+        document.getElementById('lista-conteudo').innerHTML = lista.map(i => `<li>${i}</li>`).join('');
+    </script>
+</body>
+</html>
